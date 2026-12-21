@@ -1,15 +1,15 @@
 # CSV Quality Checker
 
-A FastAPI-based microservice for validating CSV data quality. Upload a CSV file and get instant reports on missing values, duplicate rows, schema conformity, and column statistics.
+A simple and robust FastAPI application to validate CSV files. Upload a CSV, define your rules (e.g., non-null columns, expected types, unique constraints), and get a detailed data quality report instantly.
 
 ## Features
-- Missing value detection per column
-- Duplicate row identification
-- Basic data profiling and summary stats
-- RESTful endpoints for easy integration
+- Upload CSV via REST API
+- Check for missing values
+- Validate data types (integer, float, string, date)
+- Detect duplicate rows
+- JSON-based validation report
 
 ## Quickstart
-```bash
-pip install -r requirements.txt
-uvicorn src.main:app --reload
-```
+1. Install dependencies: `pip install -r requirements.txt`
+2. Run the app: `uvicorn src.main:app --reload`
+3. Open docs: `http://localhost:8000/docs`
