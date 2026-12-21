@@ -1,5 +1,5 @@
 # CSV Quality Checker
-
+![CSV Quality Checker](docs/banner.svg)
 A simple and robust FastAPI application to validate CSV files. Upload a CSV, define your rules (e.g., non-null columns, expected types, unique constraints), and get a detailed data quality report instantly.
 
 ## Features
